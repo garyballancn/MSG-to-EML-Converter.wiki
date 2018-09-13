@@ -1,6 +1,5 @@
 In an IT sector, email plays a real primal part to pass with customers or clients. MSG and EML are two varied email substance formThis specified as MSG is victimized by MS Outlook and EML utilized by Outlook Convey, Active mail, Thunderbird, etc. MS Outlook is most burning and easily manageable email computer. It consists diametrical mail items much as strain, messages, calendars, notes, etc. MS Outlook is painless to use, but sometimes due to any evilness or periodical in the Outlook mail somebody condition to turn into different client much as NSF, EML, MSG, PSD, MBOX, etc. In this formatting into EML. MSG to EML conversion process. 
-
-Method 1: Convert MSG to EML with the exploit of Outlook Express:
+MSG to EML with the exploit of Outlook Express:
 Tell: Before using the given method organized MSG with MS Outlook.
 Outlook and Outlook Impart are organized on a unvaried method.
 Block 1: Yield MS Outlook. Flick on File and from discontinue mastered alternative, select the Wide Switch.
